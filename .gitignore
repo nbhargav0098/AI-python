@@ -1,0 +1,23 @@
+# secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# virtual environment
+venv/
+.venv/
+
+# generated files
+__pycache__/
+*.pyc
+*.log
+
+# OS and editor
+.DS_Store
+.vscode/
+.claude/
+
+# course material, not mine to publish
+*.pdf
